@@ -1,7 +1,7 @@
 # À propos
-Je suis doctorant contractuel en histoire contemporaine à l’[Université Paris 1 Panthéon-Sorbonne](https://www.pantheonsorbonne.fr/), au sein du [Centre d’histoire du XIXe siècle](https://centrehistoire19esiecle.pantheonsorbonne.fr/). Ma thèse, préparée sous la direction d’Anne-Emmanuelle Demartini, porte sur l'histoire des masculinités, étudiées à partir de la question du sexe entre hommes. Elle s’appuie principalement sur des archives judiciaires et policières concernant les espaces urbains et ruraux de l’ouest de la France, des années 1900 aux années 1950.
+Depuis septembre 2025, je suis doctorant contractuel en histoire contemporaine à l’[Université Paris 1 Panthéon-Sorbonne](https://www.pantheonsorbonne.fr/), au sein du [Centre d’histoire du XIXe siècle](https://centrehistoire19esiecle.pantheonsorbonne.fr/). Ma thèse, préparée sous la direction d’Anne-Emmanuelle Demartini, propose une histoire queer des masculinités, étudiées à partir de la question du sexe entre hommes. Elle s’appuie principalement sur des archives judiciaires et policières concernant les espaces urbains et ruraux de l’ouest de la France, des années 1900 aux années 1950.
 
-> Ailleurs sur le web : [HAL](https://cv.hal.science/quentin-trichard), [ORCID](https://orcid.org/0009-0004-6943-1439), [IDREF](https://www.idref.fr/292190018), [theses.fr](https://theses.fr/s421009), [pantheon-sorbonne.fr](https://www.pantheonsorbonne.fr/page-perso/quentin.trichard@)
+> Ailleurs sur le web : [HAL](https://cv.hal.science/quentin-trichard), [ORCID](https://orcid.org/0009-0004-6943-1439), [IdRef](https://www.idref.fr/292190018), [theses.fr](https://theses.fr/s421009), [pantheon-sorbonne.fr](https://www.pantheonsorbonne.fr/page-perso/quentin.trichard@)
 
 # Domaines de recherche
 - Histoire contemporaine
@@ -20,14 +20,14 @@ Je suis doctorant contractuel en histoire contemporaine à l’[Université Pari
 
 # Activités scientifiques
 ## Publications
-« Repenser l’histoire des sexualités entre hommes depuis les espaces ruraux (France métropolitaine, années 1920-1950) », *Genre, sexualité & société*, 2026, vol. 35, DOI : https://doi.org/10.4000/16gts.
+« Repenser l’histoire des sexualités entre hommes depuis les espaces ruraux (France métropolitaine, années 1920-1950) », *Genre, sexualité & société*, 2026, vol. 35, DOI : [https://doi.org/10.4000/16gts](https://doi.org/10.4000/16gts).
 
-« Hugo Bouvard, Gays et lesbiennes en politique. Représenter les minorités sexuelles en France et aux États-Unis », *Genre & Histoir*e, 2025, vol. 36, DOI : https://doi.org/10.4000/15dyi.
+« Hugo Bouvard, Gays et lesbiennes en politique. Représenter les minorités sexuelles en France et aux États-Unis », *Genre & Histoir*e, 2025, vol. 36, DOI : [https://doi.org/10.4000/15dyi](https://doi.org/10.4000/15dyi).
 
 ## Organisation d'évenements
-(avec Sherine Berzig, Paul Durand, Romain Jaouen) Workshop international (12 participant·es), Chercher “l'homosexualité” dans les archives judiciaires. Enjeux épistémologiques, méthodologiques et politiques (XVIIIe-XXe siècles), Aubervilliers, Campus Condorcet, 07-08/11/2025. Avec le soutien de l’EUR GSST (EHESS/Ined) et de l’Iris (CNRS/EHESS/Inserm/USPN). DOI : https://doi.org/10.58079/14awy.
+(avec Sherine Berzig, Paul Durand, Romain Jaouen) Workshop international (12 participant·es), Chercher “l'homosexualité” dans les archives judiciaires. Enjeux épistémologiques, méthodologiques et politiques (XVIIIe-XXe siècles), Aubervilliers, Campus Condorcet, 07-08/11/2025. Avec le soutien de l’EUR GSST (EHESS/Ined) et de l’Iris (CNRS/EHESS/Inserm/USPN). DOI : [https://doi.org/10.58079/14awy](https://doi.org/10.58079/14awy).
 
-(avec Sherine Berzig, Paul Durand, Romain Jaouen) Workshop international (8 participant·es), Homosexualités et archives judiciaires. Nouvelles perspectives pour une histoire des sexualités (Europe, XVIIIe-XXe siècles), Aubervilliers, Campus Condorcet, 22/11/2024. Avec le soutien de l’EUR GSST (EHESS/Ined) et de l’Iris (CNRS/EHESS/Inserm/USPN). DOI : https://doi.org/10.58079/1211y.
+(avec Sherine Berzig, Paul Durand, Romain Jaouen) Workshop international (8 participant·es), Homosexualités et archives judiciaires. Nouvelles perspectives pour une histoire des sexualités (Europe, XVIIIe-XXe siècles), Aubervilliers, Campus Condorcet, 22/11/2024. Avec le soutien de l’EUR GSST (EHESS/Ined) et de l’Iris (CNRS/EHESS/Inserm/USPN). DOI : [https://doi.org/10.58079/1211y](https://doi.org/10.58079/1211y).
 
 ## Communications orales
 « Masculinités déviantes et moralité publique. Le maintien de l’ordre sexuel dans les espaces ruraux (ouest de la France, 1900-1960) », Colloque Sécurité(s) rurale(s). Préfets, gendarmes et autres acteurs de la sécurité publique face aux crises (XIX-XXIe siècles), Grenoble, Sciences Po Grenoble et UGA, 11-12/12/2026.
@@ -49,9 +49,9 @@ Je suis doctorant contractuel en histoire contemporaine à l’[Université Pari
 « Enquêtes et sexualités entre hommes. Une histoire des interactions sexuelles intra-masculines par le matériau judiciaire », Journées jeunes chercheur·es du master histoire, Aubervilliers, EHESS, 19-20/03/2024.
 
 # Activités d'enseignement
-2026-2027 : Ordres et désordres en Europe au XIXe siècle (Travaux dirigés, L2, 72h)
+2026-2027 : Ordres et désordres en Europe au XIXe siècle (Travaux dirigés, L2, 72h).
 
-2025-2026 : Ordres et désordres en Europe au XIXe siècle (Travaux dirigés, L2, 72h)
+2025-2026 : Ordres et désordres en Europe au XIXe siècle (Travaux dirigés, L2, 72h).
 
 # Activités administratives
-2025-2027 : Représentant des doctorant·es au conseil de laboratoire du Centre d'histoire du XIXe siècle (UR3550, Université Paris 1 Panthéon-Sorbonne, Sorbonne Université)
+2025-2027 : Représentant des doctorant·es au conseil de laboratoire du Centre d'histoire du XIXe siècle (UR3550, Université Paris 1 Panthéon-Sorbonne, Sorbonne Université).
