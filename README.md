@@ -1,15 +1,13 @@
-```
-« Crime contre-nature !, s'exclame la Sainte Doctrine.
-Crime
-contre la Nature qui entre
-parée de feuillages, toute verdure dehors.
-La Nature qui entre et qui dit : Ce n'est pas un crime
-contre la Nature car telle est
-sa nature.
-(Raclements de gorge, petits rires, sifflements, huées.) »
-```
->Luis Felipe Fabre, *La sodomie en Nouvelle-Espagne*, Baume-les-Dames, Æncrages, 2026, p. 39
+>Crime contre-nature !, s'exclame la Sainte Doctrine.
+>Crime
+>contre la Nature qui entre
+>parée de feuillages, toute verdure dehors.
+>La Nature qui entre et qui dit : Ce n'est pas un crime
+>contre la Nature car telle est
+>sa nature.
+>(Raclements de gorge, petits rires, sifflements, huées.)
 
+>Luis Felipe Fabre, *La sodomie en Nouvelle-Espagne*, Baume-les-Dames, Æncrages, 2026, p. 39
 
 # À propos
 Depuis septembre 2025, je suis doctorant contractuel en histoire contemporaine à l’[Université Paris 1 Panthéon-Sorbonne](https://www.pantheonsorbonne.fr/), au sein du [Centre d’histoire du XIXe siècle](https://centrehistoire19esiecle.pantheonsorbonne.fr/). Ma thèse, préparée sous la direction d’Anne-Emmanuelle Demartini, propose une histoire queer des masculinités, étudiées à partir de la question du sexe entre hommes. Elle s’appuie principalement sur des archives judiciaires et policières concernant les espaces urbains et ruraux de l’ouest de la France, des années 1900 aux années 1950.
