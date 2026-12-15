@@ -22,9 +22,9 @@ Ailleurs sur le web :
 - [HAL](https://cv.hal.science/quentin-trichard), [ORCID](https://orcid.org/0009-0004-6943-1439), [IdRef](https://www.idref.fr/292190018), [theses.fr](https://theses.fr/s421009), [pantheon-sorbonne.fr](https://www.pantheonsorbonne.fr/page-perso/quentin.trichard@)
 
 # Expérience professionnelle
-2025-2028 : Doctorant contractuel, Université Paris 1 Panthéon-Sorbonne, Centre d'histoire du XIXe siècle
+2025-2028 : Doctorant contractuel, Université Paris 1 Panthéon-Sorbonne, Centre d'histoire du XIXe siècle.
 
-2024-2025 : Apprenti archiviste, EHESS, Service des archives
+2024-2025 : Apprenti archiviste, EHESS, Service des archives.
 
 # Formation universitaire
 2024-2025 : Master professionnel archives, Université Paris 8 Vincennes Saint-Denis, mention très bien. Mémoire : *Fabriquer les archives en service intermédiaire. Le cas des archives de présidence à l’EHESS*, dir. Caroline Douki et Marine Coquet.
@@ -35,11 +35,11 @@ Ailleurs sur le web :
 
 2019 : Baccalauréat ES spécialité économie approfondie, mention très bien.
 
-# Activités scientifiques
+# Activité scientifique
 ## Publications
 « Repenser l’histoire des sexualités entre hommes depuis les espaces ruraux (France métropolitaine, années 1920-1950) », *Genre, sexualité & société*, 2026, vol. 35, DOI : [https://doi.org/10.4000/16gts](https://doi.org/10.4000/16gts).
 
-« Hugo Bouvard, Gays et lesbiennes en politique. Représenter les minorités sexuelles en France et aux États-Unis », *Genre & Histoir*e, 2025, vol. 36, DOI : [https://doi.org/10.4000/15dyi](https://doi.org/10.4000/15dyi).
+« Hugo Bouvard, Gays et lesbiennes en politique. Représenter les minorités sexuelles en France et aux États-Unis », *Genre & Histoire*, 2025, vol. 36, DOI : [https://doi.org/10.4000/15dyi](https://doi.org/10.4000/15dyi).
 
 ## Organisation d'évenements
 (avec Sherine Berzig, Paul Durand, Romain Jaouen) Workshop international (12 participant·es), Chercher “l'homosexualité” dans les archives judiciaires. Enjeux épistémologiques, méthodologiques et politiques (XVIIIe-XXe siècles), Aubervilliers, Campus Condorcet, 07-08/11/2025. Avec le soutien de l’EUR GSST (EHESS/Ined) et de l’Iris (CNRS/EHESS/Inserm/USPN). DOI : [https://doi.org/10.58079/14awy](https://doi.org/10.58079/14awy).
@@ -47,7 +47,7 @@ Ailleurs sur le web :
 (avec Sherine Berzig, Paul Durand, Romain Jaouen) Workshop international (8 participant·es), Homosexualités et archives judiciaires. Nouvelles perspectives pour une histoire des sexualités (Europe, XVIIIe-XXe siècles), Aubervilliers, Campus Condorcet, 22/11/2024. Avec le soutien de l’EUR GSST (EHESS/Ined) et de l’Iris (CNRS/EHESS/Inserm/USPN). DOI : [https://doi.org/10.58079/1211y](https://doi.org/10.58079/1211y).
 
 ## Communications orales
-« Masculinités déviantes et moralité publique. Le maintien de l’ordre sexuel dans les espaces ruraux (ouest de la France, 1900-1960) », Colloque Sécurité(s) rurale(s). Préfets, gendarmes et autres acteurs de la sécurité publique face aux crises (XIX-XXIe siècles), Grenoble, Sciences Po Grenoble et UGA, 11-12/12/2026.
+« Masculinités déviantes et moralité publique. Le maintien de l’ordre sexuel dans les espaces ruraux (ouest de la France, 1900-1960) », Colloque Sécurité(s) rurale(s). Préfets, gendarmes et autres acteurs de la sécurité publique face aux crises (XIX-XXIe siècles), Grenoble, Sciences Po Grenoble, 10-11/12/2026.
 
 « Une aiguille dans une botte de foin. Enjeux méthodologiques d’une recherche queer dans les archives judiciaires », Séminaire Histoire des mondes sociaux. Représentations, sensibilités, expériences (XIX-XXe siècles), Paris, Université Paris 1 Panthéon-Sorbonne, 25/11/2026.
 
@@ -65,10 +65,10 @@ Ailleurs sur le web :
 
 « Enquêtes et sexualités entre hommes. Une histoire des interactions sexuelles intra-masculines par le matériau judiciaire », Journées jeunes chercheur·es du master histoire, Aubervilliers, EHESS, 19-20/03/2024.
 
-# Activités d'enseignement
+# Activité d'enseignement
 2026-2027 : Ordres et désordres en Europe au XIXe siècle (Travaux dirigés, L2, 72h).
 
 2025-2026 : Ordres et désordres en Europe au XIXe siècle (Travaux dirigés, L2, 72h).
 
-# Activités administratives
+# Activité administrative
 2025-2027 : Représentant des doctorant·es au conseil de laboratoire du Centre d'histoire du XIXe siècle (UR3550, Université Paris 1 Panthéon-Sorbonne, Sorbonne Université).
