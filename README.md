@@ -8,7 +8,7 @@
 >(Raclements de gorge, petits rires, sifflements, huées.)
 >Luis Felipe Fabre, *La sodomie en Nouvelle-Espagne*, Baume-les-Dames, Æncrages, 2026, p. 39
 
->![Archives municipales de Brest, 5Fi7708, Urinoirs de la ville. - Projets : plan n°1 constitué d'une planche de 20 plans des urinoirs de différents types à travers la ville, 1874-1875](https://github.com/quentin-trichard/quentin-trichard.github.io/blob/758ba4f8744dc566d47eb5522e7cea297995771e/_5Fi7708.JPG)
+>![](https://github.com/quentin-trichard/quentin-trichard.github.io/blob/758ba4f8744dc566d47eb5522e7cea297995771e/_5Fi7708.JPG)
 >Archives municipales de Brest, [5Fi7708](https://archives.mairie-brest.fr/4DCGI/Web_VisuImgDfExterne/034/5Fi7708/ILUMP999), Urinoirs de la ville. - Projets : plan n°1 constitué d'une planche de 20 plans des urinoirs de différents types à travers la ville, 1874-1875.
 
 # À propos
