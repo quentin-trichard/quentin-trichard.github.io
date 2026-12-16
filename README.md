@@ -8,8 +8,8 @@
 >(Raclements de gorge, petits rires, sifflements, huées.)
 >Luis Felipe Fabre, *La sodomie en Nouvelle-Espagne*, Baume-les-Dames, Æncrages, 2026, p. 39
 
-><br/><img src='/_5Fi7708.JPG'>
->Archives municipales de Brest, [5Fi7708](https://archives.mairie-brest.fr/4DCGI/Web_VisuImgDfExterne/034/5Fi7708/ILUMP999), Urinoirs de la ville. - Projets : plan n°1 constitué d'une planche de 20 plans des urinoirs de différents types à travers la ville, 1874-1875.
+>![](https://raw.githubusercontent.com/quentin-trichard/quentin-trichard.github.io/758ba4f8744dc566d47eb5522e7cea297995771e/_5Fi7708.JPG)
+>Archives municipales de Brest, [5Fi7708](https://archives.mairie-brest.fr/4DCGI/Web_VisuImgDfExterne/034/5Fi7708/ILUMP999), Urinoirs de la ville. – Projets : plan n°1 constitué d'une planche de 20 plans des urinoirs de différents types à travers la ville, 1874-1875.
 
 # À propos
 Depuis septembre 2025, je suis doctorant contractuel en histoire contemporaine à l’[Université Paris 1 Panthéon-Sorbonne](https://www.pantheonsorbonne.fr/), au sein du [Centre d’histoire du XIXe siècle](https://centrehistoire19esiecle.pantheonsorbonne.fr/). Ma thèse, préparée sous la direction d’Anne-Emmanuelle Demartini, propose une histoire queer des masculinités, étudiées à partir de la question du sexe entre hommes. Elle s’appuie principalement sur des archives judiciaires et policières concernant les espaces urbains et ruraux de l’ouest de la France, des années 1900 aux années 1950.
