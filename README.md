@@ -14,10 +14,17 @@
 # À propos
 Depuis septembre 2025, je suis doctorant contractuel en histoire contemporaine à l’[Université Paris 1 Panthéon-Sorbonne](https://www.pantheonsorbonne.fr/), au sein du [Centre d’histoire du XIXe siècle](https://centrehistoire19esiecle.pantheonsorbonne.fr/). Ma thèse, préparée sous la direction d’Anne-Emmanuelle Demartini, propose une histoire queer des masculinités, étudiées à partir de la question du sexe entre hommes. Elle s’appuie principalement sur des archives judiciaires et policières concernant les espaces urbains et ruraux de l’ouest de la France, des années 1900 aux années 1950.
 
-Domaines de recherche
+Disciplines et champs de recherche
 - Histoire contemporaine
+- Études sur le genre et la sexualité
 - Études queer
-- Genre et sexualité
+- Archivistique
+
+Thèmes et objets de recherche
+- Genre et masculinités
+- Sexualité et homosexualité
+- Quotidiens populaires urbains et ruraux
+- Déviance et délinquance
 - Institutions, normes et pratiques pénales
 
 Ailleurs sur le web : 
@@ -45,7 +52,7 @@ Ailleurs sur le web :
 « Repenser l’histoire des sexualités entre hommes depuis les espaces ruraux (France métropolitaine, années 1920-1950) », *Genre, sexualité & société*, 2026, vol. 35, DOI : [https://doi.org/10.4000/16gts](https://doi.org/10.4000/16gts).
 
 #### Compte-rendu
-« À propos de Régis Schlagdenhauffen, Sexualités impudiques... Outrages à la pudeur : récit de deux siècles de contrôle des moeurs en France, La Tour d'Aigues, L'Aube, 2025 », *Grief*, 2026, vol. 13, n° 1, p.111-116.
+« À propos de Régis Schlagdenhauffen, Sexualités impudiques... Outrages à la pudeur : récit de deux siècles de contrôle des moeurs en France, La Tour d'Aigues, L'Aube, 2025 », *Grief*, 2026, vol. 13, n° 1, p. 111-116.
 
 « Hugo Bouvard, Gays et lesbiennes en politique. Représenter les minorités sexuelles en France et aux États-Unis », *Genre & Histoire*, 2025, vol. 36, DOI : [https://doi.org/10.4000/15dyi](https://doi.org/10.4000/15dyi).
 
