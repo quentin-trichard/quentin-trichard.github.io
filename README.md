@@ -61,7 +61,7 @@ Ailleurs sur le web :
 
 ### Communication
 #### Colloque
-« Masculinités déviantes et moralité publique. Le maintien de l’ordre sexuel dans les espaces ruraux (ouest de la France, 1900-1960) », Colloque Sécurité(s) rurale(s). Préfets, gendarmes et autres acteurs de la sécurité publique face aux crises (XIX-XXIe siècles), Grenoble, Sciences Po Grenoble, 10-11/12/2026.
+« Masculinités déviantes et moralité publique. Le maintien de l’ordre sexuel dans les espaces ruraux (ouest de la France, 1900-1960) », Colloque Sécurités rurales. Préfets, gendarmes et autres acteurs de la sécurité publique face aux crises (XIX-XXIe siècles), Grenoble, Sciences Po Grenoble, 10-11/12/2026.
 
 « “Si j’allais avec lui c’était presque seulement pour l’argent”. Le rôle ambivalent de l’échange économique dans la sexualité entre hommes majeurs et mineurs (ouest de la France, 1900-1960) », Colloque Avec contrepartie. Consentement et transactions sexuelles, du XVIIIe siècle à nos jours, Rennes, Université Rennes 2, 02-03/11/2026.
 
